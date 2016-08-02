@@ -7,7 +7,7 @@
 
 * 示例：
 
-    <pre><code>Authorization:Bearer [token]</code></pre>
+<pre><code>Authorization:Bearer [token]</code></pre>
 
 
 ## 图集列表接口[REST][GET]
