@@ -25,6 +25,11 @@
     },
 ]</code></pre>
 
+## 图集详情[REST][GET]
+<pre><code>/albums/{$id}</code></pre>
+参数：
++ *expand : images,randomImage,relations,tag
+
 ## 用户fav图集列表[AUTH][GET]
 <pre><code>/album/fav-list</code></pre>
 
