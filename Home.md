@@ -13,8 +13,8 @@
 ## 图集列表接口[REST][GET]
 <pre><code>/album</code></pre>
 参数：
-+ *tagId：tagSid
-+ *expand:images,randomImage,relations,tag
++ *tagId : tagSid
++ *expand : images,randomImage,relations,tag
 
 返回：
 <pre><code>[
@@ -66,7 +66,7 @@
 <pre><code>/album/like</code></pre>
 
 参数：
-+ sid：图集sid
++ sid : 图集sid
 
 返回：
 <pre><code>{
@@ -79,7 +79,7 @@
 <pre><code>/album/fav</code></pre>
 
 参数：
-+ sid：图集sid
++ sid : 图集sid
 
 返回：
 <pre><code>{
@@ -91,7 +91,7 @@
 <pre><code>/album/dig-image</code></pre>
 
 参数：
-+ sid：图片sid
++ sid : 图片sid
 
 返回：
 <pre><code>{
@@ -103,7 +103,7 @@
 <pre><code>/album/bury-image</code></pre>
 
 参数：
-+ sid：图片sid
++ sid : 图片sid
 
 返回：
 <pre><code>{
@@ -115,7 +115,7 @@
 <pre><code>/tag</code></pre>
 
 参数：
-+ *expand：subTags
++ *expand : subTags
 
 返回值
 <pre><code>[
