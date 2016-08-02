@@ -27,7 +27,6 @@
         "is_review":0
         "imageNum":50
     },
-    ...
 ]</code></pre>
 
 ## 用户fav图集列表[auth]
@@ -44,7 +43,6 @@
         "is_review": 0,
         "imageNum": 图片数
     },
-    ...
 ]</code></pre>
 
 ## 用户like图集列表[auth]
@@ -61,7 +59,6 @@
         "is_review": 0,
         "imageNum": 图片数
     },
-    ...
 ]</code></pre>
 
 
@@ -115,7 +112,7 @@
 }</code></pre>
 
 ## 标签列表接口[rest]
-<pre><code>/tag/</code></pre>
+<pre><code>/tag</code></pre>
 
 参数：
 + *expand：subTags
