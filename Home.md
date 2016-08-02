@@ -121,6 +121,6 @@
 <pre><code>[
     {
         "sid":标签sid，
-	"name":标签name
+        "name":标签name
     }
 ]</code></pre>
