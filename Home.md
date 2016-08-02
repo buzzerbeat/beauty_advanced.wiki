@@ -13,7 +13,7 @@
 ## 图集列表接口[REST][GET]
 <pre><code>/album</code></pre>
 参数：
-+ *tagId : tagSid
++ *tagId : 标签的Sid
 + *expand : images,randomImage,relations,tag
 
 返回：
