@@ -1,8 +1,8 @@
 # API接口说明
 
 ## 注：
-* [rest]表示接口为RESTful风格接口
-* [auth]表示Header需要传Authorization
+* [REST]表示接口为RESTful风格接口
+* [AUTH]表示Header需要传Authorization
 * 带*参数表示可选参数
 
 * 示例：
@@ -10,7 +10,7 @@
     <pre><code>Authorization:Bearer [token]</code></pre>
 
 
-## 图集列表接口[rest]
+## 图集列表接口[REST][GET]
 <pre><code>/album</code></pre>
 参数：
 + *tagId：tagSid
@@ -29,7 +29,7 @@
     },
 ]</code></pre>
 
-## 用户fav图集列表[auth]
+## 用户fav图集列表[AUTH][GET]
 <pre><code>/album/fav-list</code></pre>
 
 返回：
@@ -45,7 +45,7 @@
     },
 ]</code></pre>
 
-## 用户like图集列表[auth]
+## 用户like图集列表[AUTH][GET]
 <pre><code>/album/like-list</code></pre>
 
 返回：
@@ -62,7 +62,7 @@
 ]</code></pre>
 
 
-## 用户增加like图集接口[auth]
+## 用户增加like图集接口[AUTH][POST]
 <pre><code>/album/like</code></pre>
 
 参数：
@@ -75,7 +75,7 @@
 }</code></pre>
 
 
-## 用户增加fav图集接口[auth]
+## 用户增加fav图集接口[AUTH][POST]
 <pre><code>/album/fav</code></pre>
 
 参数：
@@ -87,7 +87,7 @@
     "message":""
 }</code></pre>
 
-## 用户顶图片接口[auth]
+## 用户顶图片接口[AUTH][POST]
 <pre><code>/album/dig-image</code></pre>
 
 参数：
@@ -99,7 +99,7 @@
     "message":""
 }</code></pre>
 
-## 用户踩图片接口[auth]
+## 用户踩图片接口[AUTH][POST]
 <pre><code>/album/bury-image</code></pre>
 
 参数：
@@ -111,7 +111,7 @@
     "message":""
 }</code></pre>
 
-## 标签列表接口[rest]
+## 标签列表接口[REST][GET]
 <pre><code>/tag</code></pre>
 
 参数：
